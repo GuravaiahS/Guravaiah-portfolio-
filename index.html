@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Portfolio</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:#0f172a;color:#fff}
+header{display:flex;justify-content:space-between;align-items:center;padding:20px 8%;background:#111827}
+nav a{color:#fff;text-decoration:none;margin-left:20px}
+.hero{height:90vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center}
+.hero span{color:#38bdf8}.btn{background:#38bdf8;color:#000;padding:12px 24px;border-radius:8px;text-decoration:none}
+section{padding:70px 10%}h2{text-align:center;margin-bottom:30px;color:#38bdf8}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+.card{background:#1e293b;padding:20px;border-radius:10px}
+footer{text-align:center;padding:20px;background:#111827}
+</style>
+</head>
+<body>
+<header><h2>Portfolio</h2><nav><a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav></header>
+<section class="hero"><h1>Hello, I'm <span>Your Name</span></h1><p>Web Developer | Designer | Programmer</p><br><a class="btn" href="#projects">View My Work</a></section>
+<section id="about"><h2>About</h2><p>I build responsive and modern websites.</p></section>
+<section id="projects"><h2>Projects</h2><div class="cards"><div class="card">Portfolio</div><div class="card">Weather App</div><div class="card">To-Do App</div></div></section>
+<section id="skills"><h2>Skills</h2><div class="cards"><div class="card">HTML</div><div class="card">CSS</div><div class="card">JavaScript</div></div></section>
+<section id="contact"><h2>Contact</h2><p>your@email.com</p></section>
+<footer>© 2026 Your Name</footer>
+</body></html>
